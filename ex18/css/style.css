@@ -98,7 +98,7 @@ body { padding: 20px 14px; }
 --color-secondary: #7cc47f;
 --border-light: #44403c;
 }
-.photo-frame img { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); }
+.photo-frame img { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); filter: brightness(0.92); }
 }
 @media (prefers-reduced-motion: reduce) {
 *, *::before, *::after { transition: none !important; animation: none !important; }
