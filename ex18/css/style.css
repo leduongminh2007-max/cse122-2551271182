@@ -109,6 +109,10 @@ h1 { font-size: 24px; }
 :root { --text-muted: var(--text-main); }
 .flavors { border-width: 3px; }
 }
+@media (forced-colors: active) {
+.flavors, .site-footer { border-color: CanvasText; }
+.photo-frame img { forced-color-adjust: none; }
+}
 @media print {
 body { background: #fff; color: #000; padding: 0; }
 .photo-frame img, .flavors { box-shadow: none; }
