@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551271182",
+  "version": "1.0.0",
+  "description": "CSE122 - Bai tap Phat trien ung dung Web co ban - Le Quang Minh 2551271182",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Le Quang Minh <2551271182@e.tlu.edu.vn>",
+  "license": "MIT"
+}

@@ -1,1 +1,52 @@
-# cse122-2551271182
+# CSE122 — Bài tập Phát triển ứng dụng Web cơ bản (TLU)
+
+Bài thực hành HTML/CSS/JS môn CSE122, Trường Đại học Thủy lợi.
+
+## Tác giả
+
+- **Họ và tên:** Lê Quang Minh
+- **MSSV:** 2551271182
+- **Email:** 2551271182@e.tlu.edu.vn
+- **GitHub:** https://github.com/leduongminh2007-max/cse122-2551271182
+- **Demo:** https://leduongminh2007-max.github.io/cse122-2551271182/
+
+## Cài đặt & Chạy thử
+
+```bash
+git clone https://github.com/leduongminh2007-max/cse122-2551271182.git
+cd cse122-2551271182
+npm start   # npx serve .
+```
+
+Hoặc mở `exNN/index.html` bằng Live Server (VS Code).
+
+## Cấu trúc
+
+```text
+cse122-2551271182/
+├── exNN/            # ex01..ex18: index.html, css/, js/, images/
+├── docs/            # ảnh chụp giao diện
+├── package.json
+└── README.md
+```
+
+## Ảnh chụp giao diện
+
+(Đang cập nhật ảnh chụp các bài trong `docs/`.)
+
+## Danh sách bài tập
+
+| Bài | Demo |
+|---|---|
+| ex01 | https://leduongminh2007-max.github.io/cse122-2551271182/ex01/ |
+| ex02 | https://leduongminh2007-max.github.io/cse122-2551271182/ex02/ |
+| ex03 | https://leduongminh2007-max.github.io/cse122-2551271182/ex03/ |
+| ex04 | https://leduongminh2007-max.github.io/cse122-2551271182/ex04/ |
+| ex05 | https://leduongminh2007-max.github.io/cse122-2551271182/ex05/ |
+| ex06 | https://leduongminh2007-max.github.io/cse122-2551271182/ex06/ |
+| ex07 | https://leduongminh2007-max.github.io/cse122-2551271182/ex07/ |
+| ex08 | https://leduongminh2007-max.github.io/cse122-2551271182/ex08/ |
+| ex09 | https://leduongminh2007-max.github.io/cse122-2551271182/ex09/ |
+| ex10 | https://leduongminh2007-max.github.io/cse122-2551271182/ex10/ |
+| ex11 | https://leduongminh2007-max.github.io/cse122-2551271182/ex11/ |
+| ex18 — Bông điên điển | https://leduongminh2007-max.github.io/cse122-2551271182/ex18/ |
