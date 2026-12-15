@@ -32,7 +32,7 @@ cse122-2551271182/
 
 ## Ảnh chụp giao diện
 
-(Đang cập nhật ảnh chụp các bài trong `docs/`.)
+![ex18](docs/ex18-preview.png)
 
 ## Danh sách bài tập
 
