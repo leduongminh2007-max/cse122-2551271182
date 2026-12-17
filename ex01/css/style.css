@@ -1,56 +1,64 @@
-* {
-  box-sizing: border-box;
+:root {
+--bg-page: #ffffff;
+--bg-card: #FFFDE7;
+--bg-title: #FFD9E6;
+--border-card: #9E9E9E;
+--color-red: #D40000;
+--color-blue: #0033CC;
 }
-
+* { box-sizing: border-box; }
 body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 24px 16px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #ffffff;
-  font-family: "Times New Roman", Times, serif;
+margin: 0;
+min-height: 100vh;
+padding: 24px 16px;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: var(--bg-page);
+font-family: "Times New Roman", Times, serif;
+touch-action: manipulation;
 }
-
-.khung-tho {
-  width: 100%;
-  max-width: 640px;
-  padding: 24px;
-  background-color: #FFFDE7;
-  border: 1px solid #9E9E9E;
-  text-align: center;
+.poem-card {
+width: 100%;
+max-width: 640px;
+padding: 24px;
+background-color: var(--bg-card);
+border: 1px solid var(--border-card);
+text-align: center;
 }
-
-.tieu-de {
-  margin: 0 0 20px;
-  padding: 6px 0;
-  background-color: #FFD9E6;
-  color: #D40000;
-  font-size: 26px;
-  font-weight: 700;
-  text-transform: uppercase;
+.poem-title {
+margin: 0 0 20px;
+padding: 6px 0;
+background-color: var(--bg-title);
+color: var(--color-red);
+font-size: 26px;
+font-weight: 700;
+text-transform: uppercase;
 }
-
-.kho-xanh,
-.kho-do {
-  margin: 0;
-  font-style: italic;
-  line-height: 1.7;
+.stanza-blue, .stanza-red { margin: 0; font-style: italic; line-height: 1.7; }
+.stanza-blue { color: var(--color-blue); }
+.stanza-red { color: var(--color-red); }
+.divider { width: 55%; height: 1px; border: none; background-color: var(--color-blue); margin: 16px auto; }
+::selection { background: var(--color-red); color: #fff; }
+:focus-visible { outline: 3px solid var(--color-red); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+:root {
+--bg-page: #121212;
+--bg-card: #26231a;
+--bg-title: #4a2430;
+--border-card: #57534e;
+--color-red: #ff8a80;
+--color-blue: #8ab4ff;
 }
-
-.kho-xanh {
-  color: #0033CC;
+body { color: #e7e5e4; }
 }
-
-.kho-do {
-  color: #D40000;
+@media (prefers-reduced-motion: reduce) {
+*, *::before, *::after { transition: none !important; animation: none !important; }
 }
-
-.duong-ke {
-  width: 55%;
-  height: 1px;
-  border: none;
-  background-color: #0033CC;
-  margin: 16px auto;
+@media (prefers-contrast: more) {
+.poem-card { border-width: 2px; }
+}
+@media print {
+body { background: #fff; padding: 0; }
+.poem-card { border-color: #000; }
 }
