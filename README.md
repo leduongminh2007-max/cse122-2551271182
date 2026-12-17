@@ -50,3 +50,9 @@ cse122-2551271182/
 | ex10 | https://leduongminh2007-max.github.io/cse122-2551271182/ex10/ |
 | ex11 | https://leduongminh2007-max.github.io/cse122-2551271182/ex11/ |
 | ex18 — Bông điên điển | https://leduongminh2007-max.github.io/cse122-2551271182/ex18/ |
+| ex19 — Mũi Né | https://leduongminh2007-max.github.io/cse122-2551271182/ex19/ |
+| ex20 — Hiệu ứng ảnh | https://leduongminh2007-max.github.io/cse122-2551271182/ex20/ |
+| ex21 — Hệ thống bài tập | https://leduongminh2007-max.github.io/cse122-2551271182/ex21/ |
+| ex22 — Chế độ Tối / Sáng | https://leduongminh2007-max.github.io/cse122-2551271182/ex22/ |
+| ex23 — Thư viện ảnh Hover | https://leduongminh2007-max.github.io/cse122-2551271182/ex23/ |
+| ex24 — Bảng giá khoá học | https://leduongminh2007-max.github.io/cse122-2551271182/ex24/ |
