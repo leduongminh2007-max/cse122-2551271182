@@ -83,6 +83,9 @@ body { padding: 24px 14px; }
 }
 .photo-col img { filter: brightness(0.92); }
 }
+@media (hover: none) {
+.photo-col:hover img, .content-box:hover { transform: none; }
+}
 @media (prefers-reduced-motion: reduce) {
 *, *::before, *::after { transition: none !important; animation: none !important; }
 .photo-col:hover img, .content-box:hover { transform: none; }
