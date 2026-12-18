@@ -32,7 +32,7 @@ align-items: center;
 gap: 14px;
 }
 .banner-area img { height: 40px; width: auto; }
-.banner-area h1 { font-size: 22px; font-weight: 700; }
+.banner-area h1 { font-size: 22px; font-weight: 700; text-wrap: balance; }
 .menu-area {
 grid-area: menu;
 background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
@@ -63,7 +63,7 @@ transition: box-shadow 0.25s ease;
 }
 .content-frame:hover { box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06); }
 .content-frame .intro { margin-bottom: 18px; font-size: 15px; }
-.center-content { text-align: center; line-height: 1.6; font-size: 15px; }
+.center-content { text-align: center; line-height: 1.6; font-size: 15px; text-wrap: pretty; }
 .ads-area {
 grid-area: ads;
 padding: 18px 14px;
