@@ -123,6 +123,9 @@ color: var(--text-muted);
 :root { --text-muted: var(--text-main); }
 .content-frame { border-width: 2px; }
 }
+@media (forced-colors: active) {
+.subnav-box, .content-frame { border: 1px solid CanvasText; }
+}
 @media print {
 body { background: #fff; color: #000; }
 .menu-area, .ads-area { display: none; }
