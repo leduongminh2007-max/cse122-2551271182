@@ -125,6 +125,7 @@ body { padding: 28px 14px; }
 .plan-card { border-color: CanvasText; }
 .plan-btn { border: 1px solid ButtonText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; color: #000; padding: 0; }
 .plan-card, .plan-card.featured { box-shadow: none; transform: none; break-inside: avoid; }
