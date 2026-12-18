@@ -108,6 +108,7 @@ color: var(--text-muted);
 --border-light: #44403c;
 }
 .ads-area { border-left-color: #44403c; }
+.banner-area img, .ad-card img { filter: brightness(0.9); }
 }
 @media (prefers-reduced-motion: reduce) {
 *, *::before, *::after { transition: none !important; animation: none !important; }
