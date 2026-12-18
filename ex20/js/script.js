@@ -2,6 +2,7 @@
 
 const sampleImage = document.getElementById('sample-image');
 const buttons = document.querySelectorAll('.button-bar button');
+const fxStatus = document.getElementById('fx-status');
 
 function applyFilter(button) {
     buttons.forEach((btn) => {
@@ -11,6 +12,7 @@ function applyFilter(button) {
     button.classList.add('active');
     button.setAttribute('aria-pressed', 'true');
     sampleImage.className = button.dataset.fx;
+    fxStatus.textContent = 'Hiệu ứng đang áp dụng: ' + button.textContent;
 }
 
 buttons.forEach((button) => {
