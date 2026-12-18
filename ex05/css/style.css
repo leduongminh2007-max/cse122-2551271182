@@ -16,7 +16,7 @@ color: var(--text-main);
 touch-action: manipulation;
 }
 .page { max-width: 780px; margin: 0 auto; }
-h1 { color: var(--color-title); font-size: 26px; text-align: center; margin: 0 0 22px; }
+h1 { color: var(--color-title); font-size: 26px; text-align: center; margin: 0 0 22px; text-wrap: balance; }
 .two-col { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: start; }
 .image-col img { width: 100%; height: auto; display: block; }
 .section-label {
