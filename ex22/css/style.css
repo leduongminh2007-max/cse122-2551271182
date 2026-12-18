@@ -79,6 +79,7 @@ body { padding: 20px 14px; }
 .card { border-color: CanvasText; }
 .toggle { border: 1px solid ButtonText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; color: #000; }
 .toggle { display: none; }
