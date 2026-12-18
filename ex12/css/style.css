@@ -1,0 +1,82 @@
+:root {
+--color-red: #C62828;
+--color-blue: #1565C0;
+--bg-card: rgba(255, 255, 255, 0.94);
+--bg-sheet: #FFFFFF;
+--border-sheet: #ccc;
+--text-main: #1e293b;
+}
+* { box-sizing: border-box; }
+body {
+margin: 0;
+padding: 40px 16px;
+min-height: 100vh;
+font-family: Georgia, "Times New Roman", serif;
+background: url("../images/Nen.gif") repeat;
+color: var(--text-main);
+touch-action: manipulation;
+}
+.khung-bai {
+width: 420px;
+max-width: 100%;
+margin: 0 auto;
+background: var(--bg-card);
+border-radius: 10px;
+box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+padding: 24px;
+text-align: center;
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.to-lich {
+border: 1px solid var(--border-sheet);
+background: var(--bg-sheet);
+border-radius: 6px;
+padding: 18px 12px;
+}
+.nam { color: var(--color-red); font-size: 14px; font-weight: 700; }
+.thang { color: var(--color-blue); font-size: 18px; margin-top: 2px; }
+.ngay { color: var(--color-red); font-size: 52px; font-weight: bold; line-height: 1.15; }
+.thu { color: var(--color-blue); font-size: 18px; }
+.chao { color: var(--color-red); font-size: 17px; font-style: italic; margin: 16px 0; }
+#form-lich {
+border: 2px solid var(--color-blue);
+border-radius: 8px;
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+align-items: center;
+justify-content: center;
+padding: 12px;
+font-family: Arial, Helvetica, sans-serif;
+}
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 600; }
+.field input { width: 76px; padding: 7px 8px; border: 1px solid var(--border-sheet); border-radius: 4px; font-size: 14px; text-align: center; background: var(--bg-sheet); color: var(--text-main); }
+#form-lich button { background: #546e7a; color: #fff; border: none; border-radius: 6px; padding: 10px 16px; font-size: 14px; font-weight: 600; cursor: pointer; align-self: flex-end; }
+#form-lich button:hover { background: #455a64; }
+::selection { background: var(--color-blue); color: #fff; }
+:focus-visible { outline: 3px solid var(--color-blue); outline-offset: 2px; }
+@media (max-width: 480px) {
+.khung-bai { padding: 16px; }
+.ngay { font-size: 44px; }
+}
+@media (prefers-color-scheme: dark) {
+:root {
+--color-red: #ef5350;
+--color-blue: #64b5f6;
+--bg-card: rgba(30, 41, 59, 0.94);
+--bg-sheet: #1e293b;
+--border-sheet: #475569;
+--text-main: #e2e8f0;
+}
+}
+@media (prefers-reduced-motion: reduce) {
+*, *::before, *::after { transition: none !important; animation: none !important; }
+}
+@media (prefers-contrast: more) {
+.to-lich, #form-lich { border-width: 2px; }
+}
+@media print {
+body { background: #fff; padding: 0; }
+.khung-bai { box-shadow: none; }
+#form-lich { display: none; }
+}
