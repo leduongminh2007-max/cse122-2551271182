@@ -121,6 +121,10 @@ body { padding: 28px 14px; }
 :root { --text-muted: var(--text-main); --text-body: var(--text-main); }
 .plan-card { border-width: 2px; }
 }
+@media (forced-colors: active) {
+.plan-card { border-color: CanvasText; }
+.plan-btn { border: 1px solid ButtonText; }
+}
 @media print {
 body { background: #fff; color: #000; padding: 0; }
 .plan-card, .plan-card.featured { box-shadow: none; transform: none; break-inside: avoid; }
