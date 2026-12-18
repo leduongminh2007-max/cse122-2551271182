@@ -106,6 +106,7 @@ body { padding: 16px 12px; }
 .button-bar button { border: 1px solid ButtonText; }
 .button-bar button.active { background-color: Highlight; color: HighlightText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; color: #000; }
 .photo-frame { box-shadow: none; }
