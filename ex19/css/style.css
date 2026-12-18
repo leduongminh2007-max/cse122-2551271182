@@ -94,6 +94,9 @@ body { padding: 24px 14px; }
 :root { --text-muted: var(--text-main); }
 .content-box { border-width: 3px; }
 }
+@media (forced-colors: active) {
+.content-box { border-color: CanvasText; }
+}
 @media print {
 body { background: #fff; color: #000; padding: 0; }
 .photo-col img, .content-box { box-shadow: none; }
