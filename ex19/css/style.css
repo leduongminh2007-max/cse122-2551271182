@@ -36,6 +36,7 @@ font-size: 28px;
 font-weight: 700;
 margin-bottom: 16px;
 text-shadow: 1px 1px 0 var(--color-gold-shadow), 2px 2px 4px rgba(0, 0, 0, 0.25);
+text-wrap: balance;
 }
 .content-box {
 border: 2px dashed var(--color-border);
@@ -46,7 +47,7 @@ line-height: 1.75;
 transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 .content-box:hover { box-shadow: 0 6px 18px rgba(224, 123, 0, 0.12); transform: translateY(-2px); }
-.content-box p { margin-bottom: 14px; text-align: justify; font-size: 16px; }
+.content-box p { margin-bottom: 14px; text-align: justify; font-size: 16px; text-wrap: pretty; }
 .content-box p:last-child { margin-bottom: 0; }
 .highlight { color: var(--color-accent); font-weight: 700; }
 .site-footer {
