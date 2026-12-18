@@ -34,6 +34,7 @@ color: var(--color-red);
 font-size: 26px;
 font-weight: 700;
 text-transform: uppercase;
+text-wrap: balance;
 }
 .stanza-blue, .stanza-red { margin: 0; font-style: italic; line-height: 1.7; }
 .stanza-blue { color: var(--color-blue); }
