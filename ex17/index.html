@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bài 17 CSE122 - Kiểm tra dữ liệu biểu mẫu đăng ký bằng JavaScript: họ tên, email, mật khẩu và xác nhận.">
+<meta name="author" content="Lê Quang Minh - 2551271182">
+<meta name="theme-color" content="#c2410c">
+<meta name="color-scheme" content="light dark">
+<title>Bài 17 - Đăng ký tài khoản</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<form class="the-dk" id="signup-form" novalidate>
+<h1>Đăng ký tài khoản</h1>
+<p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+<div class="truong">
+<label for="full-name">Họ và tên</label>
+<input type="text" id="full-name" name="full-name" placeholder="Nguyễn Văn An" autocomplete="name">
+<div class="tb" id="tb-full-name" aria-live="polite"></div>
+</div>
+<div class="truong">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+<div class="tb" id="tb-email" aria-live="polite"></div>
+</div>
+<div class="truong">
+<label for="password">Mật khẩu</label>
+<input type="password" id="password" name="password" autocomplete="new-password">
+<div class="tb" id="tb-password" aria-live="polite"></div>
+</div>
+<div class="truong">
+<label for="confirm-password">Xác nhận mật khẩu</label>
+<input type="password" id="confirm-password" name="confirm-password" autocomplete="new-password">
+<div class="tb" id="tb-confirm-password" aria-live="polite"></div>
+</div>
+<button type="submit">Đăng ký</button>
+<p class="tb" id="form-status" role="status"></p>
+</form>
+</body>
+</html>
