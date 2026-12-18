@@ -27,8 +27,8 @@ overflow: hidden;
 box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 header { background-color: var(--color-brand); color: #ffffff; padding: 20px 26px; }
-header h1 { margin: 0 0 6px; font-size: 22px; }
-header p { margin: 0; font-size: 13.5px; opacity: 0.92; }
+header h1 { margin: 0 0 6px; font-size: 22px; text-wrap: balance; }
+header p { margin: 0; font-size: 13.5px; opacity: 0.92; text-wrap: pretty; }
 .contact-form { padding: 24px 26px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 .form-field { display: flex; flex-direction: column; margin-bottom: 16px; }
