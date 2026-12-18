@@ -18,4 +18,12 @@ toggle.addEventListener('click', () => {
 });
 
 const savedTheme = localStorage.getItem('ex22-theme');
-if (savedTheme) setTheme(savedTheme === 'toi');
+const media = window.matchMedia('(prefers-color-scheme: dark)');
+if (savedTheme) {
+    setTheme(savedTheme === 'toi');
+} else {
+    setTheme(media.matches);
+    media.addEventListener('change', (event) => {
+        if (!localStorage.getItem('ex22-theme')) setTheme(event.matches);
+    });
+}
