@@ -110,6 +110,10 @@ color: var(--text-muted);
 .ads-area { border-left-color: #44403c; }
 .banner-area img, .ad-card img { filter: brightness(0.9); }
 }
+@media (hover: none) {
+.ad-card:hover img { transform: none; }
+.menu-area a:hover { padding-left: 16px; }
+}
 @media (prefers-reduced-motion: reduce) {
 *, *::before, *::after { transition: none !important; animation: none !important; }
 .ad-card:hover img { transform: none; }
