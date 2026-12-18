@@ -3,11 +3,19 @@
 const toggle = document.getElementById('theme-toggle');
 const statusText = document.getElementById('status-text');
 
-toggle.addEventListener('click', () => {
-    document.body.classList.toggle('toi');
-    const isDark = document.body.classList.contains('toi');
+function setTheme(isDark) {
+    document.body.classList.toggle('toi', isDark);
     toggle.setAttribute('aria-pressed', String(isDark));
     statusText.textContent = isDark
         ? 'Đây là giao diện ở chế độ TỐI (đang bật).'
         : 'Đây là giao diện ở chế độ SÁNG (đang bật).';
+}
+
+toggle.addEventListener('click', () => {
+    const isDark = !document.body.classList.contains('toi');
+    setTheme(isDark);
+    localStorage.setItem('ex22-theme', isDark ? 'toi' : 'sang');
 });
+
+const savedTheme = localStorage.getItem('ex22-theme');
+if (savedTheme) setTheme(savedTheme === 'toi');
