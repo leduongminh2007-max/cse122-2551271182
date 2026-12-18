@@ -102,6 +102,10 @@ body { padding: 16px 12px; }
 @media (prefers-contrast: more) {
 :root { --text-muted: var(--text-main); --border-btn: var(--text-btn); }
 }
+@media (forced-colors: active) {
+.button-bar button { border: 1px solid ButtonText; }
+.button-bar button.active { background-color: Highlight; color: HighlightText; }
+}
 @media print {
 body { background: #fff; color: #000; }
 .photo-frame { box-shadow: none; }
