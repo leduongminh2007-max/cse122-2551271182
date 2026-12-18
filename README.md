@@ -24,7 +24,7 @@ Hoặc mở `exNN/index.html` bằng Live Server (VS Code).
 
 ```text
 cse122-2551271182/
-├── exNN/            # ex01..ex18: index.html, css/, js/, images/
+├── exNN/            # ex01..ex24: index.html, css/, js/, images/
 ├── docs/            # ảnh chụp giao diện
 ├── package.json
 └── README.md
@@ -49,6 +49,12 @@ cse122-2551271182/
 | ex09 | https://leduongminh2007-max.github.io/cse122-2551271182/ex09/ |
 | ex10 | https://leduongminh2007-max.github.io/cse122-2551271182/ex10/ |
 | ex11 | https://leduongminh2007-max.github.io/cse122-2551271182/ex11/ |
+| ex12 — In lịch tờ | https://leduongminh2007-max.github.io/cse122-2551271182/ex12/ |
+| ex13 — Đồng hồ số điện tử | https://leduongminh2007-max.github.io/cse122-2551271182/ex13/ |
+| ex14 — 6 kỳ quan thiên nhiên | https://leduongminh2007-max.github.io/cse122-2551271182/ex14/ |
+| ex15 — Máy tính bỏ túi | https://leduongminh2007-max.github.io/cse122-2551271182/ex15/ |
+| ex16 — Danh sách việc cần làm | https://leduongminh2007-max.github.io/cse122-2551271182/ex16/ |
+| ex17 — Đăng ký tài khoản | https://leduongminh2007-max.github.io/cse122-2551271182/ex17/ |
 | ex18 — Bông điên điển | https://leduongminh2007-max.github.io/cse122-2551271182/ex18/ |
 | ex19 — Mũi Né | https://leduongminh2007-max.github.io/cse122-2551271182/ex19/ |
 | ex20 — Hiệu ứng ảnh | https://leduongminh2007-max.github.io/cse122-2551271182/ex20/ |
