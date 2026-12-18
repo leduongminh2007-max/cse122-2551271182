@@ -24,8 +24,8 @@ touch-action: manipulation;
 .svg-defs { position: absolute; }
 .container { width: 100%; max-width: 760px; display: flex; flex-direction: column; align-items: center; gap: 22px; }
 .page-header { text-align: center; }
-.page-header h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
-.page-header p { font-size: 14px; color: var(--text-muted); }
+.page-header h1 { font-size: 24px; font-weight: 700; margin-bottom: 6px; text-wrap: balance; }
+.page-header p { font-size: 14px; color: var(--text-muted); text-wrap: pretty; }
 .photo-frame {
 width: 100%;
 max-width: 460px;
