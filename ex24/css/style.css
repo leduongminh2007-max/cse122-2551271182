@@ -74,6 +74,8 @@ transition: background-color 0.2s ease, transform 0.15s ease;
 .plan-btn:hover { background-color: var(--bg-btn-hover); transform: translateY(-1px); }
 .plan-card.featured .plan-btn { background-color: var(--color-primary); color: #ffffff; }
 .plan-card.featured .plan-btn:hover { background-color: var(--color-primary-dark); }
+.plan-card.selected { border-color: var(--color-primary); box-shadow: 0 10px 24px rgba(79, 70, 229, 0.18); }
+.plan-card.selected .plan-btn { background-color: var(--color-primary); color: #ffffff; }
 .site-footer {
 max-width: 980px;
 margin: 40px auto 0;
