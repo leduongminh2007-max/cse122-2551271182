@@ -126,6 +126,7 @@ color: var(--text-muted);
 @media (forced-colors: active) {
 .subnav-box, .content-frame { border: 1px solid CanvasText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; color: #000; }
 .menu-area, .ads-area { display: none; }
