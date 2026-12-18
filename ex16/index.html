@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bài 16 CSE122 - Quản lý danh sách việc cần làm: thêm, xoá, đánh dấu hoàn thành và đếm việc chưa xong.">
+<meta name="author" content="Lê Quang Minh - 2551271182">
+<meta name="theme-color" content="#6d28d9">
+<meta name="color-scheme" content="light dark">
+<title>Bài 16 - Danh sách việc cần làm</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<article class="ung-dung">
+<header>
+<h1>Danh sách việc cần làm</h1>
+<p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+</header>
+<form class="thanh-nhap" id="task-form">
+<label class="visually-hidden" for="new-task">Tên công việc mới</label>
+<input type="text" id="new-task" placeholder="Hoàn thành bài tập Lập trình Web" autocomplete="off" required>
+<button type="submit">Thêm</button>
+</form>
+<ul id="task-list"></ul>
+<footer class="chan-trang">
+<p id="counter" role="status">Còn 0 việc chưa hoàn thành</p>
+</footer>
+</article>
+</body>
+</html>
