@@ -75,6 +75,10 @@ body { padding: 20px 14px; }
 :root { --text-sub: var(--text); }
 .card { border-width: 2px; }
 }
+@media (forced-colors: active) {
+.card { border-color: CanvasText; }
+.toggle { border: 1px solid ButtonText; }
+}
 @media print {
 body { background: #fff; color: #000; }
 .toggle { display: none; }
