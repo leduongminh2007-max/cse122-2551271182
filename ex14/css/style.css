@@ -88,6 +88,10 @@ header { background-color: #1b5e20; }
 @media (prefers-contrast: more) {
 .the { border-width: 2px; }
 }
+@media (forced-colors: active) {
+.the { border-color: CanvasText; }
+.site-footer { border-top-color: CanvasText; }
+}
 @media print {
 body { background: #fff; padding: 0; }
 .page { border: none; }
