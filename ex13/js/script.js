@@ -21,5 +21,10 @@ function capNhat() {
             : 'Chào buổi tối';
 }
 
+for (let i = 0; i <= 9; i++) {
+    const preloaded = new Image();
+    preloaded.src = 'images/0' + i + '.gif';
+}
+
 capNhat();
 setInterval(capNhat, 1000);
