@@ -30,6 +30,8 @@ function checkField(field) {
     const input = document.getElementById(field.id);
     const feedback = document.getElementById('tb-' + field.id);
     const error = field.validate(input.value);
+    input.setAttribute('aria-invalid', String(Boolean(error)));
+    input.setAttribute('aria-describedby', feedback.id);
     input.classList.toggle('loi', Boolean(error));
     input.classList.toggle('ok', !error);
     feedback.classList.toggle('loi', Boolean(error));
