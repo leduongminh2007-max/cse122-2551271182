@@ -58,6 +58,10 @@ text-wrap: balance;
 @media (prefers-contrast: more) {
 .clock-frame { border: 2px solid #fff; }
 }
+@media (forced-colors: active) {
+.clock-frame { border: 2px solid CanvasText; }
+.greeting { border: 1px solid CanvasText; }
+}
 @media print {
 body { background: #fff; padding: 0; }
 .clock-frame, .greeting { box-shadow: none; }
