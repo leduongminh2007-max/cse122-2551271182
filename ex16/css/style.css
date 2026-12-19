@@ -81,6 +81,7 @@ li.done .o-kiem { background-color: #6d28d9; }
 .o-kiem { border-color: ButtonText; }
 .nut-xoa, .thanh-nhap button { border: 1px solid ButtonText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; padding: 0; }
 .ung-dung { box-shadow: none; }
