@@ -41,6 +41,7 @@ function createItem(task) {
     remove.type = 'button';
     remove.className = 'nut-xoa';
     remove.textContent = 'Xoá';
+    remove.setAttribute('aria-label', 'Xoá việc: ' + task.text);
     const toggle = () => {
         task.done = !task.done;
         render();
