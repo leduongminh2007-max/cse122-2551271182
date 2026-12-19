@@ -30,7 +30,10 @@ form.addEventListener('submit', (event) => {
     const day = Number(document.getElementById('input-day').value);
     const month = Number(document.getElementById('input-month').value);
     const year = Number(document.getElementById('input-year').value);
-    renderCalendar(new Date(year, month - 1, day));
+    const maxDay = new Date(year, month, 0).getDate();
+    const clampedDay = Math.min(day, maxDay);
+    document.getElementById('input-day').value = String(clampedDay);
+    renderCalendar(new Date(year, month - 1, clampedDay));
 });
 
 const today = new Date();
