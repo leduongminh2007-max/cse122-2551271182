@@ -82,6 +82,9 @@ header { background-color: #1b5e20; }
 *, *::before, *::after { transition: none !important; animation: none !important; }
 .the:hover { transform: none; }
 }
+@media (hover: none) {
+.the:hover { transform: none; box-shadow: none; }
+}
 @media (prefers-contrast: more) {
 .the { border-width: 2px; }
 }
