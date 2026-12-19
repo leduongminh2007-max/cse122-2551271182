@@ -60,7 +60,14 @@ function createItem(task) {
 }
 
 function render() {
-    listEl.replaceChildren(...tasks.map(createItem));
+    if (tasks.length === 0) {
+        const empty = document.createElement('li');
+        empty.className = 'empty';
+        empty.textContent = 'Chưa có công việc nào — thêm việc mới ở trên.';
+        listEl.replaceChildren(empty);
+    } else {
+        listEl.replaceChildren(...tasks.map(createItem));
+    }
     updateCounter();
     localStorage.setItem('ex16-tasks', JSON.stringify(tasks));
 }
