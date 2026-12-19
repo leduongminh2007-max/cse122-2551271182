@@ -44,6 +44,7 @@ border-radius: 8px;
 font-size: 14px;
 background-color: var(--bg-form);
 color: var(--text-main);
+transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 input.loi { border-color: var(--color-error); background-color: var(--bg-error); }
 input.ok { border-color: var(--color-ok); background-color: var(--bg-form); }
