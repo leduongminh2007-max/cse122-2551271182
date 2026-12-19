@@ -2,6 +2,8 @@
 
 const digits = Array.from(document.querySelectorAll('.digit'));
 const greetingEl = document.getElementById('greeting');
+const clockText = document.getElementById('clock-text');
+let lastMinute = -1;
 
 function capNhat() {
     const now = new Date();
@@ -13,6 +15,10 @@ function capNhat() {
             img.src = 'images/' + file;
         }
     });
+    if (now.getMinutes() !== lastMinute) {
+        lastMinute = now.getMinutes();
+        clockText.textContent = 'Bây giờ là ' + now.getHours() + ' giờ ' + now.getMinutes() + ' phút';
+    }
     const hour = now.getHours();
     greetingEl.textContent = hour < 12
         ? 'Chào buổi sáng'
