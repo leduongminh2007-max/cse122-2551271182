@@ -75,6 +75,10 @@ font-family: Arial, Helvetica, sans-serif;
 @media (prefers-contrast: more) {
 .to-lich, #form-lich { border-width: 2px; }
 }
+@media (forced-colors: active) {
+.to-lich, #form-lich { border-color: CanvasText; }
+#form-lich button { border: 1px solid ButtonText; }
+}
 @media print {
 body { background: #fff; padding: 0; }
 .khung-bai { box-shadow: none; }
