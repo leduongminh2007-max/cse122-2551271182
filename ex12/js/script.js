@@ -39,3 +39,4 @@ document.getElementById('input-month').value = String(today.getMonth() + 1);
 document.getElementById('input-year').value = String(today.getFullYear());
 renderCalendar(today);
 renderGreeting();
+setInterval(renderGreeting, 60000);
