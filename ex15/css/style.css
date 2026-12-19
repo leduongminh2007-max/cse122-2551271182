@@ -74,6 +74,7 @@ transition: filter 0.15s ease, transform 0.1s ease;
 .man-hinh { border: 1px solid CanvasText; }
 .ban-phim button { border: 1px solid ButtonText; }
 }
+@page { margin: 1.5cm; }
 @media print {
 body { background: #fff; padding: 0; }
 .may-tinh { box-shadow: none; }
