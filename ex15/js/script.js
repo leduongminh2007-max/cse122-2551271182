@@ -102,6 +102,10 @@ function handleKey(key) {
             resultEl.textContent = 'Lỗi';
         }
     } else {
+        if (key === '.') {
+            const segment = input.split(/[+\-×÷%()]/).pop();
+            if (segment.includes('.')) return;
+        }
         input += key;
     }
     refresh();
