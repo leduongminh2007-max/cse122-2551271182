@@ -50,7 +50,11 @@ fields.forEach((field) => {
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const allValid = fields.map(checkField).every(Boolean);
+    const results = fields.map(checkField);
+    const allValid = results.every(Boolean);
+    if (!allValid) {
+        document.getElementById(fields[results.indexOf(false)].id).focus();
+    }
     statusEl.classList.toggle('ok', allValid);
     statusEl.classList.toggle('loi', !allValid);
     statusEl.textContent = allValid
