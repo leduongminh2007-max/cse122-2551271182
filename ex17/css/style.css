@@ -90,6 +90,10 @@ button[type="submit"] { background-color: #c2410c; }
 @media (prefers-contrast: more) {
 .truong input { border-width: 3px; }
 }
+@media (forced-colors: active) {
+.truong input { border-color: CanvasText; }
+button[type="submit"] { border: 1px solid ButtonText; }
+}
 @media print {
 body { background: #fff; padding: 0; }
 .the-dk { box-shadow: none; }
