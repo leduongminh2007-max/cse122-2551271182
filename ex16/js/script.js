@@ -1,10 +1,20 @@
 'use strict';
 
-const tasks = [
-    { text: 'Đọc chương HTML5 cơ bản', done: true },
-    { text: 'Làm bài tập CSS Grid', done: false },
-    { text: 'Quay video OBS nộp bài', done: false }
-];
+function loadTasks() {
+    try {
+        const saved = JSON.parse(localStorage.getItem('ex16-tasks'));
+        if (Array.isArray(saved)) return saved;
+    } catch {
+        // storage hỏng thì quay về danh sách mặc định
+    }
+    return [
+        { text: 'Đọc chương HTML5 cơ bản', done: true },
+        { text: 'Làm bài tập CSS Grid', done: false },
+        { text: 'Quay video OBS nộp bài', done: false }
+    ];
+}
+
+const tasks = loadTasks();
 
 const listEl = document.getElementById('task-list');
 const counterEl = document.getElementById('counter');
@@ -52,6 +62,7 @@ function createItem(task) {
 function render() {
     listEl.replaceChildren(...tasks.map(createItem));
     updateCounter();
+    localStorage.setItem('ex16-tasks', JSON.stringify(tasks));
 }
 
 formEl.addEventListener('submit', (event) => {
