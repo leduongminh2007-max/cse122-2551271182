@@ -33,4 +33,13 @@ for (let i = 0; i <= 9; i++) {
 }
 
 capNhat();
-setInterval(capNhat, 1000);
+let timerId = setInterval(capNhat, 1000);
+
+document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+        clearInterval(timerId);
+    } else {
+        capNhat();
+        timerId = setInterval(capNhat, 1000);
+    }
+});
