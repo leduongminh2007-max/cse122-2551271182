@@ -90,24 +90,39 @@ function refresh() {
     expressionEl.textContent = input || '0';
 }
 
-document.querySelectorAll('.ban-phim button').forEach((button) => {
-    button.addEventListener('click', () => {
-        const key = button.dataset.key;
-        if (key === 'C') {
-            input = '';
-            resultEl.textContent = '0';
-        } else if (key === '=') {
-            try {
-                const value = evaluate(input);
-                resultEl.textContent = String(Math.round(value * 1e10) / 1e10);
-            } catch {
-                resultEl.textContent = 'Lỗi';
-            }
-        } else {
-            input += key;
+function handleKey(key) {
+    if (key === 'C') {
+        input = '';
+        resultEl.textContent = '0';
+    } else if (key === '=') {
+        try {
+            const value = evaluate(input);
+            resultEl.textContent = String(Math.round(value * 1e10) / 1e10);
+        } catch {
+            resultEl.textContent = 'Lỗi';
         }
+    } else {
+        input += key;
+    }
+    refresh();
+}
+
+document.querySelectorAll('.ban-phim button').forEach((button) => {
+    button.addEventListener('click', () => handleKey(button.dataset.key));
+});
+
+document.addEventListener('keydown', (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const mapped = { Enter: '=', Escape: 'C', '*': '×', '/': '÷' }[event.key] || event.key;
+    if (mapped === 'Backspace') {
+        event.preventDefault();
+        input = input.slice(0, -1);
         refresh();
-    });
+        return;
+    }
+    if (mapped.length !== 1 || !'0123456789.+-×÷%()=C'.includes(mapped)) return;
+    event.preventDefault();
+    handleKey(mapped);
 });
 
 refresh();
