@@ -24,7 +24,7 @@ const inputEl = document.getElementById('new-task');
 
 function updateCounter() {
     const remaining = tasks.filter((task) => !task.done).length;
-    counterEl.textContent = 'Còn ' + remaining + ' việc chưa hoàn thành';
+    counterEl.textContent = 'Còn ' + remaining + ' việc chưa hoàn thành · Đã xong ' + (tasks.length - remaining);
     clearBtn.hidden = remaining === tasks.length;
 }
 
