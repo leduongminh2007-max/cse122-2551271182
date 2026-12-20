@@ -94,12 +94,15 @@ function handleKey(key) {
     if (key === 'C') {
         input = '';
         resultEl.textContent = '0';
+        resultEl.classList.remove('loi');
     } else if (key === '=') {
         try {
             const value = evaluate(input);
             resultEl.textContent = String(Math.round(value * 1e10) / 1e10);
-        } catch {
-            resultEl.textContent = 'Lỗi';
+            resultEl.classList.remove('loi');
+        } catch (error) {
+            resultEl.textContent = error.message;
+            resultEl.classList.add('loi');
         }
     } else {
         if (key === '.') {
