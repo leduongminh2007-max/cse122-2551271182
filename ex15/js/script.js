@@ -130,6 +130,11 @@ document.addEventListener('keydown', (event) => {
     if (mapped.length !== 1 || !'0123456789.+-×÷%()=C'.includes(mapped)) return;
     event.preventDefault();
     handleKey(mapped);
+    const pressed = document.querySelector('.ban-phim button[data-key="' + mapped + '"]');
+    if (pressed) {
+        pressed.classList.add('nhan');
+        setTimeout(() => pressed.classList.remove('nhan'), 150);
+    }
 });
 
 refresh();
