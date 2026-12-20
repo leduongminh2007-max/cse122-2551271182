@@ -72,6 +72,9 @@ button[type="submit"]:hover { filter: brightness(1.1); }
 :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
 @media (max-width: 480px) {
 .the-dk { padding: 18px 16px; }
+.truong input { padding: 12px; }
+#password { padding-right: 56px; }
+button[type="submit"] { padding: 14px; }
 }
 @media (prefers-color-scheme: dark) {
 :root {
