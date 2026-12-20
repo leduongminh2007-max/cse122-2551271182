@@ -63,6 +63,7 @@ form.addEventListener('submit', (event) => {
     event.preventDefault();
     const results = fields.map(checkField);
     const allValid = results.every(Boolean);
+    form.classList.toggle('hop-le', allValid);
     if (!allValid) {
         document.getElementById(fields[results.indexOf(false)].id).focus();
     }
