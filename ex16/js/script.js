@@ -18,13 +18,20 @@ const tasks = loadTasks();
 
 const listEl = document.getElementById('task-list');
 const counterEl = document.getElementById('counter');
+const clearBtn = document.getElementById('clear-done');
 const formEl = document.getElementById('task-form');
 const inputEl = document.getElementById('new-task');
 
 function updateCounter() {
     const remaining = tasks.filter((task) => !task.done).length;
     counterEl.textContent = 'Còn ' + remaining + ' việc chưa hoàn thành';
+    clearBtn.hidden = remaining === tasks.length;
 }
+
+clearBtn.addEventListener('click', () => {
+    tasks.splice(0, tasks.length, ...tasks.filter((task) => !task.done));
+    render();
+});
 
 function createItem(task) {
     const li = document.createElement('li');

@@ -47,7 +47,7 @@ li.done .o-kiem { background-color: var(--color-brand); }
 li.done .ten-viec { text-decoration: line-through; color: var(--text-done); }
 .nut-xoa { background-color: var(--bg-delete); color: var(--color-delete); border: none; border-radius: 6px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
 .nut-xoa:hover { filter: brightness(0.95); }
-.chan-trang { padding: 14px 24px; }
+.chan-trang { padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .chan-trang p { margin: 0; font-size: 14px; color: var(--text-muted); }
 ::selection { background: var(--color-brand); color: #fff; }
 :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
