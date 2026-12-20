@@ -40,6 +40,15 @@ function checkField(field) {
     return !error;
 }
 
+const toggleBtn = document.getElementById('toggle-password');
+toggleBtn.addEventListener('click', () => {
+    const pass = document.getElementById('password');
+    const show = pass.type === 'password';
+    pass.type = show ? 'text' : 'password';
+    toggleBtn.textContent = show ? 'Ẩn' : 'Hiện';
+    toggleBtn.setAttribute('aria-pressed', String(show));
+});
+
 fields.forEach((field) => {
     document.getElementById(field.id).addEventListener('input', () => {
         checkField(field);
