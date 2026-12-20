@@ -82,7 +82,7 @@ function render() {
 
 formEl.addEventListener('submit', (event) => {
     event.preventDefault();
-    const text = inputEl.value.trim();
+    const text = inputEl.value.replace(/\s+/g, ' ').trim();
     if (!text) return;
     tasks.push({ text, done: false });
     inputEl.value = '';
