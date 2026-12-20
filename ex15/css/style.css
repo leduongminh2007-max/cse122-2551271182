@@ -40,6 +40,7 @@ margin-bottom: 14px;
 }
 .phep-tinh { margin: 0; font-size: 16px; min-height: 20px; word-break: break-all; }
 .ket-qua { margin: 4px 0 0; font-size: 34px; font-weight: 700; word-break: break-all; }
+.ket-qua.loi { font-size: 18px; color: #f87171; }
 .ban-phim { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .ban-phim button {
 border: none;
