@@ -60,6 +60,7 @@ transition: filter 0.15s ease, transform 0.1s ease;
 .nut-phep { background-color: var(--bg-op); }
 .nut-xoa { background-color: var(--bg-clear); }
 .nut-bang { background-color: var(--bg-equal); grid-column: 1 / -1; }
+.goi-y { color: #94a3b8; font-size: 12px; text-align: center; margin: 12px 0 0; }
 ::selection { background: var(--bg-equal); color: #fff; }
 :focus-visible { outline: 3px solid var(--color-screen); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) {
