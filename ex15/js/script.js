@@ -84,6 +84,7 @@ function evaluate(source) {
 
 const expressionEl = document.getElementById('expression');
 const resultEl = document.getElementById('result');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let input = '';
 
 function refresh() {
@@ -131,7 +132,7 @@ document.addEventListener('keydown', (event) => {
     event.preventDefault();
     handleKey(mapped);
     const pressed = document.querySelector('.ban-phim button[data-key="' + mapped + '"]');
-    if (pressed) {
+    if (pressed && !reduceMotion.matches) {
         pressed.classList.add('nhan');
         setTimeout(() => pressed.classList.remove('nhan'), 150);
     }
