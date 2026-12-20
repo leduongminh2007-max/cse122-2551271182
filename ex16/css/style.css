@@ -54,6 +54,8 @@ li.done .ten-viec { text-decoration: line-through; color: var(--text-done); }
 :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
 @media (max-width: 480px) {
 .thanh-nhap, #task-list, .chan-trang, header { padding-left: 16px; padding-right: 16px; }
+.nut-xoa { padding: 8px 14px; }
+.o-kiem { width: 26px; height: 26px; }
 }
 @media (prefers-color-scheme: dark) {
 :root {
