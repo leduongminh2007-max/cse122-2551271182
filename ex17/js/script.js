@@ -51,6 +51,9 @@ toggleBtn.addEventListener('click', () => {
 
 fields.forEach((field) => {
     document.getElementById(field.id).addEventListener('input', () => {
+        statusEl.textContent = '';
+        statusEl.classList.remove('ok', 'loi');
+        form.classList.remove('hop-le');
         checkField(field);
         if (field.id === 'password') {
             const confirm = fields[3];
