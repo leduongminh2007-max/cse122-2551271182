@@ -72,4 +72,5 @@ form.addEventListener('submit', (event) => {
     statusEl.textContent = allValid
         ? '✓ Dữ liệu hợp lệ, sẵn sàng gửi.'
         : '✗ Vui lòng sửa các trường báo lỗi phía trên.';
+    if (allValid) statusEl.focus();
 });
