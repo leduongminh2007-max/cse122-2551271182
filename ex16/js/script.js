@@ -87,6 +87,7 @@ formEl.addEventListener('submit', (event) => {
     tasks.push({ text, done: false });
     inputEl.value = '';
     render();
+    inputEl.focus();
 });
 
 render();
