@@ -1,3 +1,9 @@
 /* Center the registration card and cap its width on large screens. */
 .club-card { max-width: 720px; }
 body { touch-action: manipulation; }
+::selection { background: #198754; color: #fff; }
+:focus-visible { outline: 3px solid #198754; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-contrast: more) { .form-control { outline: 1px solid currentColor; } }
+@media print { body { background: #fff; padding: 0; } button { display: none; } }
