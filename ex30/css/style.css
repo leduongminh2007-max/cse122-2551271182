@@ -1,0 +1,4 @@
+/* Fixed sidebar width and slim 6px progress bars, per the specification. */
+.sidebar { width: 230px; }
+.progress { --bs-progress-height: 6px; }
+body { touch-action: manipulation; }
