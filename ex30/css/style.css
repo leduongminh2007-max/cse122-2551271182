@@ -8,3 +8,4 @@ body { touch-action: manipulation; }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media (prefers-contrast: more) { .sidebar { outline: 1px solid currentColor; } }
 @media print { body { background: #fff; } .sidebar,button { display: none; } }
+@media (max-width: 767.98px) { .sidebar { width: 100%; } }
