@@ -1,0 +1,3 @@
+/* Card images always share the same height in a row. */
+.card-img-top { height: 180px; object-fit: cover; }
+body { touch-action: manipulation; }
