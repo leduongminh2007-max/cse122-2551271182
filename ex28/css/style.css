@@ -1,0 +1,4 @@
+/* Cap content width and give every slide a uniform 360px height. */
+.container { max-width: 900px; }
+.carousel-item img { height: 360px; object-fit: cover; }
+body { touch-action: manipulation; }
