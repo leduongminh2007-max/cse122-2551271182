@@ -1,0 +1,2 @@
+/* Native table scrolling is handled by .table-responsive in Bootstrap 6. */
+body { touch-action: manipulation; }
