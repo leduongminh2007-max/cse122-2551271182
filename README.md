@@ -24,7 +24,7 @@ Hoặc mở `exNN/index.html` bằng Live Server (VS Code).
 
 ```text
 cse122-2551271182/
-├── exNN/            # ex01..ex24: index.html, css/, js/, images/
+├── exNN/            # ex01..ex30: index.html, css/, js/, images/
 ├── docs/            # ảnh chụp giao diện
 ├── package.json
 └── README.md
@@ -33,6 +33,12 @@ cse122-2551271182/
 ## Ảnh chụp giao diện
 
 ![ex18](docs/ex18-preview.png)
+![ex25](docs/ex25-preview.png)
+![ex26](docs/ex26-preview.png)
+![ex27](docs/ex27-preview.png)
+![ex28](docs/ex28-preview.png)
+![ex29](docs/ex29-preview.png)
+![ex30](docs/ex30-preview.png)
 
 ## Danh sách bài tập
 
@@ -62,3 +68,9 @@ cse122-2551271182/
 | ex22 — Chế độ Tối / Sáng | https://leduongminh2007-max.github.io/cse122-2551271182/ex22/ |
 | ex23 — Thư viện ảnh Hover | https://leduongminh2007-max.github.io/cse122-2551271182/ex23/ |
 | ex24 — Bảng giá khoá học | https://leduongminh2007-max.github.io/cse122-2551271182/ex24/ |
+| ex25 — Trang du lịch với Navbar & Grid | https://leduongminh2007-max.github.io/cse122-2551271182/ex25/ |
+| ex26 — Form đăng ký CLB Lập trình Web | https://leduongminh2007-max.github.io/cse122-2551271182/ex26/ |
+| ex27 — Danh lam thắng cảnh với Card, Dialog & Accordion | https://leduongminh2007-max.github.io/cse122-2551271182/ex27/ |
+| ex28 — Trình chiếu ảnh Carousel & Tabs | https://leduongminh2007-max.github.io/cse122-2551271182/ex28/ |
+| ex29 — Bảng dữ liệu sinh viên & Phân trang | https://leduongminh2007-max.github.io/cse122-2551271182/ex29/ |
+| ex30 — Bảng điều khiển quản trị Admin Dashboard | https://leduongminh2007-max.github.io/cse122-2551271182/ex30/ |
