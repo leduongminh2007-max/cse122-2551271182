@@ -2,3 +2,9 @@
 .card-img-top { height: 175px; object-fit: cover; }
 .accordion-icon { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; }
 body { touch-action: manipulation; }
+::selection { background: #dc3545; color: #fff; }
+:focus-visible { outline: 3px solid #dc3545; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-contrast: more) { .card-img-top { outline: 1px solid currentColor; } }
+@media print { body { background: #fff; } button { display: none; } }
