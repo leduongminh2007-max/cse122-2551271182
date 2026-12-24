@@ -2,7 +2,8 @@
 body { touch-action: manipulation; }
 ::selection { background: #0d6efd; color: #fff; }
 :focus-visible { outline: 3px solid #0d6efd; outline-offset: 2px; }
-@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } body.bg-1 { background-color: #12151c; color: #e9ecef; } .card { background-color: #1c212c; color: #e9ecef; border-color: #2f3747; } .table { --bs-table-striped-bg: rgba(255,255,255,.06); --bs-table-hover-bg: rgba(255,255,255,.09); } }
+@media (forced-colors: active) { .table { border: 1px solid CanvasText; } }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media (prefers-contrast: more) { .table { outline: 1px solid currentColor; } }
 @media print { body { background: #fff; } nav { display: none; } }
