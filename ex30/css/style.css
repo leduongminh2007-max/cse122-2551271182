@@ -4,7 +4,7 @@
 body { touch-action: manipulation; }
 ::selection { background: #0d6efd; color: #fff; }
 :focus-visible { outline: 3px solid #0d6efd; outline-offset: 2px; }
-@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } body.bg-1 { background-color: #12151c; color: #e9ecef; } .card,.card-header,.list-group-item { background-color: #1c212c; color: #e9ecef; border-color: #2f3747; } .fg-3 { color: #adb5bd; } }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } body.bg-1 { background-color: #12151c; color: #e9ecef; } .card,.card-header,.list-group-item { background-color: #1c212c; color: #e9ecef; border-color: #2f3747; } .fg-3 { color: #adb5bd; } .sidebar { background-color: #0b0e13; } }
 @media (forced-colors: active) { .card,.list-group-item { border: 1px solid CanvasText; } }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media (prefers-contrast: more) { .sidebar { outline: 1px solid currentColor; } }
