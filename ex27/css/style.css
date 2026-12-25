@@ -1,6 +1,10 @@
 /* Uniform card image height; chevron drawn with SVG stroke. */
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
 .card-img-top { height: 175px; object-fit: cover; }
 .accordion-icon { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; }
+.card { transition: transform .2s ease, box-shadow .2s ease; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15,23,42,.14); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
 body { touch-action: manipulation; }
 ::selection { background: #dc3545; color: #fff; }
 :focus-visible { outline: 3px solid #dc3545; outline-offset: 2px; }
