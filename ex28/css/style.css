@@ -1,6 +1,8 @@
 /* Cap content width and give every slide a uniform 360px height. */
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
 .container { max-width: 900px; }
 .carousel-item img { height: 360px; object-fit: cover; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { touch-action: manipulation; }
 ::selection { background: #0d6efd; color: #fff; }
 :focus-visible { outline: 3px solid #0d6efd; outline-offset: 2px; }
