@@ -1,4 +1,8 @@
 /* Native table scrolling is handled by .table-responsive in Bootstrap 6. */
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+.table-responsive { scrollbar-width: thin; }
+.table th, .table td { white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { touch-action: manipulation; }
 ::selection { background: #0d6efd; color: #fff; }
 :focus-visible { outline: 3px solid #0d6efd; outline-offset: 2px; }
